@@ -1,0 +1,5 @@
+Fecha registro|Servicio|Precio
+27/11/2026|Fisioterapia general|400
+27/11/2026|Rehabilitación deportiva|400
+27/11/2026|Terapia de sanación|400
+27/11/2026|Electroterapia|300

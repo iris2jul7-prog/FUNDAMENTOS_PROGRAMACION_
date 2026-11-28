@@ -1,0 +1,4 @@
+Fecha registro|Paciente|Telefono|Edad|Servicio|Dia|Hora|Usuario|Fecha cita|Primera vez
+Creado: 27/11/2026
+27/11/2026|Alondra Garcia|4428166553|26|Rehabilitación deportiva|Lunes|14|Iris|30/11/2026|si
+27/11/2026|Gonzalo Garcia|4467890443|35|Rehabilitación deportiva|Lunes|15|Iris|30/11/2026|no

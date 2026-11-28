@@ -1,0 +1,4 @@
+Fecha registro|Fecha cita|Dia|Hora inicio|Hora fin
+Creado: 27/11/2026
+27/11/2026|30/11/2026|Lunes|14:00|15:00
+27/11/2026|30/11/2026|Lunes|15:00|16:00

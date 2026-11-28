@@ -1,0 +1,4 @@
+Fecha registro|Paciente|Telefono|Edad|Primera vez
+Creado: 27/11/2026
+27/11/2026|Alondra Garcia|4428166553|26|si
+27/11/2026|Gonzalo Garcia|4467890443|35|no
